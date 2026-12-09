@@ -612,7 +612,7 @@ body {
   border-top: 1px solid var(--border);
 }
 
-.projects a {
+.projects a:not(.project-card) {
   display: block;
   padding: 14px 0;
   color: var(--muted-foreground);
@@ -646,11 +646,11 @@ body {
   line-height: 1.5;
 }
 
-.projects a:hover {
+.projects a:not(.project-card):hover {
   color: var(--foreground);
 }
 
-.projects a:focus-visible {
+.projects a:not(.project-card):focus-visible {
   border-radius: 2px;
   outline: 2px solid currentColor;
   outline-offset: 4px;

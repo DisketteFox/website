@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { publicAsset } from "../lib/public-asset";
 import ThemeToggle from "./theme-toggle";
 
 export default function SiteHeader() {
@@ -9,7 +10,7 @@ export default function SiteHeader() {
         <Link className="site-brand" href="/" aria-label="Portfolio home">
           <Image
             className="profile-picture"
-            src="/profile.png"
+            src={publicAsset("/profile.png")}
             alt="Profile"
             width={1024}
             height={1024}

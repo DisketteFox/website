@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { publicAsset } from "../lib/public-asset";
 
 const competenceGroups = [
   ["Programming Languages", [
@@ -87,7 +88,7 @@ export default function About() {
           <div className="about-profile">
             <Image
               className="about-profile-image"
-              src="/profile.png"
+              src={publicAsset("/profile.png")}
               alt="DisketteFox"
               width={1024}
               height={1024}
@@ -164,7 +165,7 @@ export default function About() {
                   <p className="experience-marker">03 <span>months</span></p>
                   <Image
                     className="experience-logo"
-                    src="/mpforall.png"
+                    src={publicAsset("/mpforall.png")}
                     alt=""
                     width={56}
                     height={56}
@@ -204,7 +205,7 @@ export default function About() {
                   <p className="experience-marker experience-marker-word">Since 2026</p>
                   <Image
                     className="experience-logo"
-                    src="/repaircafe.png"
+                    src={publicAsset("/repaircafe.png")}
                     alt=""
                     width={56}
                     height={56}
@@ -223,7 +224,7 @@ export default function About() {
                   <p className="experience-marker experience-marker-word">Since 2026</p>
                   <Image
                     className="experience-logo"
-                    src="/edw-radio-image.jpg"
+                    src={publicAsset("/edw-radio-image.jpg")}
                     alt=""
                     width={56}
                     height={56}

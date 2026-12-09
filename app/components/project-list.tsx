@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { publicAsset } from "../lib/public-asset";
 
 type Project = {
   name: string;
@@ -107,7 +108,7 @@ function ProjectEntries({
                   {project.image ? (
                     <Image
                       className="project-card-image"
-                      src={project.image}
+                      src={publicAsset(project.image)}
                       alt=""
                       width={64}
                       height={64}
@@ -124,7 +125,7 @@ function ProjectEntries({
                 {project.image && (
                   <Image
                     className="project-logo"
-                    src={project.image}
+                    src={publicAsset(project.image)}
                     alt=""
                     width={56}
                     height={56}
