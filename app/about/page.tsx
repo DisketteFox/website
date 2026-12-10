@@ -95,7 +95,7 @@ export default function About() {
               priority
             />
             <nav className="about-links" aria-label="Contact and profiles">
-              <a className="about-link" href="mailto:diskettefox@outlook.com">
+              <a className="about-link" href="mailto:contact@diskettefox.dev">
                 <svg className="about-link-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M3.75 6.75h16.5v10.5H3.75z" />
                   <path d="m4.5 7.5 7.5 6 7.5-6" />
@@ -104,7 +104,7 @@ export default function About() {
               </a>
               <a
                 className="about-link"
-                href="https://codeberg.org/DisketteFox"
+                href="https://github.com/DisketteFox"
                 target="_blank"
                 rel="noreferrer"
               >

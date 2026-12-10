@@ -19,7 +19,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={geistSans.variable}>
       <body>
         <SiteHeader />
-        {children}
+        <div className="site-shell">
+          {children}
+        </div>
         <SiteFooter />
       </body>
     </html>

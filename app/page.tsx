@@ -44,7 +44,7 @@ export default function Home() {
           <p className="home-eyebrow">Contact</p>
           <h2 id="home-contact-title">Have a question?</h2>
         </div>
-        <a href="mailto:diskettefox@outlook.com">diskettefox@outlook.com</a>
+        <a href="mailto:contact@diskettefox.dev">contact@diskettefox.dev</a>
       </section>
     </main>
   );

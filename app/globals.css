@@ -39,14 +39,25 @@ body {
 }
 
 body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
   margin: 0;
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
 
+.site-shell {
+  width: min(100%, 1280px);
+  flex: 1;
+  margin: 0 auto;
+  background: var(--background);
+}
+
 .site-header {
   border-bottom: 1px solid var(--border);
+  background: var(--background);
 }
 
 .site-footer {
@@ -55,6 +66,7 @@ body {
   align-items: center;
   justify-content: center;
   border-top: 1px solid var(--border);
+  background: var(--background);
   color: var(--muted-foreground);
   font-size: 14px;
 }
